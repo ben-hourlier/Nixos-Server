@@ -47,29 +47,12 @@
     };
   };
 
-  systemd.services.filebrowser = let
-    config-file = pkgs.writeText "filebrowser-quantum.yaml" ''
-      server:
-        port: 8080
-        database: /var/lib/syncthing/filebrowser-quantum.db
-        cacheDir: /var/cache/filebrowser
-        sources:
-          - path: /var/lib/syncthing/Sync
-            name: Sync
-            config:
-              defaultEnabled: true
-      auth:
-        adminUsername: ben
-    '';
-  in {
-    description = "Web interface for syncthing (FileBrowser Quantum)";
+  systemd.services.filebrowser = {
+    description = "Web interface for syncthing";
     after = [ "network.target" ];
     wantedBy = [ "multi-user.target" ];
-    path = [ pkgs.ffmpeg-headless ]; # video thumbnails and HEIC previews
     serviceConfig = {
-      ExecStart = "${pkgs.filebrowser-quantum}/bin/filebrowser-quantum -c ${config-file}";
-      EnvironmentFile = config.sops.secrets.filebrowser.path; # FILEBROWSER_ADMIN_PASSWORD=...
-      CacheDirectory = "filebrowser";
+      ExecStart = "${pkgs.filebrowser}/bin/filebrowser -a 0.0.0.0 -p 8080 -r /var/lib/syncthing/Sync -d /var/lib/syncthing/filebrowser.db";
       Restart = "always";
       User = "syncthing";
     };
