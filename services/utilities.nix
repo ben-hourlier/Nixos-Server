@@ -108,23 +108,13 @@
     domain = "wip.bhr-sys.com";
     repo = "git@github.com:ben-hourlier/wip.git";
     cvDir = "/var/lib/cv/public";
+    # Through the VPN, the site also shows guide/ (workflow and example entry) as chapter 0.
+    guideFrom = [ "100.64.0.0/10" "fd7a:115c:a1e0::/48" ];
   };
-
-  services.project = {
-    instances.ben = {
-      # The Obsidian vault mirrored by backup.nix, opened whole (read-only)
-      # to the planner.
-      notes = "/mnt/disk1/backups/github/Digital-Brain.git";
-      ai = {
-        enable = true;
-        # CLAUDE_CODE_OAUTH_TOKEN=… from `claude setup-token` (Pro subscription).
-        environmentFile = config.sops.secrets.project-claude.path;
-      };
-    };
-  };
-
-  # Claude Code is unfree: allow this package only.
-  nixpkgs.config.allowUnfreePredicate = pkg: builtins.elem (lib.getName pkg) [ "claude-code" ];
+  # The VPN resolves the site to the tailnet address, so Caddy sees a tailnet client (as for vpn sites).
+  services.headscale.settings.dns.extra_records = [
+    { name = "wip.bhr-sys.com"; type = "A"; value = config.homelab.tailnetIP; }
+  ];
 
   services.webmail = {
     instances.ben = {

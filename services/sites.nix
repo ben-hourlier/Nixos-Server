@@ -30,7 +30,6 @@
         instances = {
           ben.port = 8765;
           nina.port = 8766;
-          raph.port = 8767;
           kilian.port = 8768;
         };
       };

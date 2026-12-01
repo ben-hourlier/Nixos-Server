@@ -12,10 +12,6 @@
         owner = "root";
         mode = "0400";
       };
-      project-claude = {
-        owner = "root";
-        mode = "0400";
-      };
       porkbun = {
         owner = "root";
         mode = "0400";
