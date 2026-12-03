@@ -85,6 +85,12 @@
     port = 9940;
   };
 
+  # Public site for my tutoring students: number lines and training, no password, no database.
+  services.tutoring = {
+    enable = true;
+    instances.default.port = 9950;
+  };
+
   # Personal site: main is fetched and built every 5 min, Caddy serves it (publishing = git push).
   services.wip = {
     enable = true;

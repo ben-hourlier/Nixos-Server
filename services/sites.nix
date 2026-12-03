@@ -89,6 +89,8 @@
           }
         '';
       };
+      # Public: my tutoring students open it without an account.
+      tutoring = { title = "Tutoring"; icon = "https://tutoring.bhr-sys.com/icons/icon.svg"; port = config.services.tutoring.instances.default.port; };
       # Caddy virtual host declared by the wip module itself.
       wip = { title = "Wip"; icon = "https://wip.bhr-sys.com/favicon.svg"; ping = "https://wip.bhr-sys.com"; };
 

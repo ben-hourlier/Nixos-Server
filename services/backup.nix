@@ -19,6 +19,7 @@ let
     "git@github.com:bhr-tools/Inventory"
     "git@github.com:bhr-tools/Mail"
     "git@github.com:bhr-tools/Meals"
+    "git@github.com:bhr-tools/Tutoring"
     "git@github.com:bhr-tools/Project"
     "git@github.com:bhr-tools/Workspace-Manager"
   ];

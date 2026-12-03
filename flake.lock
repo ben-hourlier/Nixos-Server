@@ -402,6 +402,27 @@
         "type": "github"
       }
     },
+    "kit_8": {
+      "inputs": {
+        "nixpkgs": [
+          "tutoring",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796154715,
+        "narHash": "sha256-WqOj0gpEi7Sr3Ar4DpsKn2ocS9av2+KY/VjAA4wuQIE=",
+        "owner": "bhr-tools",
+        "repo": "kit",
+        "rev": "ca9512244bb5ee6d07bfa84c7a24f8326b0ad2d2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "bhr-tools",
+        "repo": "kit",
+        "type": "github"
+      }
+    },
     "mail": {
       "inputs": {
         "kit": "kit_5",
@@ -496,6 +517,7 @@
         "nixpkgs": "nixpkgs",
         "project": "project",
         "sops-nix": "sops-nix",
+        "tutoring": "tutoring",
         "wip": "wip"
       }
     },
@@ -622,6 +644,27 @@
         "owner": "nix-systems",
         "repo": "default",
         "type": "github"
+      }
+    },
+    "tutoring": {
+      "inputs": {
+        "kit": "kit_8",
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796304874,
+        "narHash": "sha256-OigAUP3hPUzUHGVleCmR4H8M9CjBKW1+QaKFf5Sgbgw=",
+        "ref": "refs/heads/main",
+        "rev": "56ef82b8cf00114117f1038b79524586668220a5",
+        "revCount": 3,
+        "type": "git",
+        "url": "ssh://git@github.com/bhr-tools/Tutoring"
+      },
+      "original": {
+        "type": "git",
+        "url": "ssh://git@github.com/bhr-tools/Tutoring"
       }
     },
     "wip": {
