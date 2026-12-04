@@ -220,11 +220,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796370075,
-        "narHash": "sha256-3uzx8Oyji70gBccHzhY47lZRM/83o+A6tjrCxH8Kq9U=",
+        "lastModified": 1796371380,
+        "narHash": "sha256-aQvyC4Mzoz14Z5zY+cdpMqOUhd7dyLMy2DWGtTFVpPA=",
         "owner": "bhr-tools",
         "repo": "GetDone",
-        "rev": "ca7db8cefd22d4b2fee6fef52f61de2041a8384a",
+        "rev": "ebf726b9caa9619086e32bda58dc376a828e8f41",
         "type": "github"
       },
       "original": {
