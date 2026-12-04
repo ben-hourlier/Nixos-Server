@@ -453,11 +453,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796320685,
-        "narHash": "sha256-Yzcse7/Tpjpw4I0dbc0zIa9RlB9MBpm09Kzs4TZuB5o=",
+        "lastModified": 1796406832,
+        "narHash": "sha256-MqsqlYkc1WckDQASc05IWmx98FCGVmHybJZUlYubfrE=",
         "owner": "bhr-tools",
         "repo": "Meals",
-        "rev": "828866a44fd137b7b069ce5e6d88c52e8381c458",
+        "rev": "4b8c9ffba45ea3411063397db0dfd49adf18df1b",
         "type": "github"
       },
       "original": {
@@ -491,11 +491,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796372636,
-        "narHash": "sha256-rvzASzfEinrkn7TCqvBIlaYd3/OWLBWgTM1L/W+2lJo=",
+        "lastModified": 1796406836,
+        "narHash": "sha256-43EC+rn0OCUZF+2hSk1ZvL4EB4Tz9bFgT2uLTAYgyMQ=",
         "ref": "refs/heads/main",
-        "rev": "cd96276134ca43d82bdc9021bcbc85dc46a75212",
-        "revCount": 94,
+        "rev": "61c606271252b0bcc7eed403c6f52fc8f7062ea2",
+        "revCount": 96,
         "type": "git",
         "url": "ssh://git@github.com/bhr-tools/Project"
       },
