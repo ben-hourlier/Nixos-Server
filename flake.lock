@@ -242,11 +242,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796129768,
-        "narHash": "sha256-ctMZKYfvOLx1qxEkeLL1mtJwZxXTbf5RpF5RNC78eSI=",
+        "lastModified": 1796373758,
+        "narHash": "sha256-ZrDDwe+5qPH6eEjYuxeOX7S4ZmJaJ92XD//c9hKm6UA=",
         "owner": "bhr-tools",
         "repo": "Inventory",
-        "rev": "efc0dea226cf24380dc50c5346a232c58c9ccb63",
+        "rev": "0bae969fe48f2cd7f59380cb33e40f9f65a7ace6",
         "type": "github"
       },
       "original": {
