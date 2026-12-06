@@ -431,11 +431,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796581473,
-        "narHash": "sha256-wUA4l/Pa9ds8OXJumeg5otqmdy4FzBl8DOyhsU3T4ek=",
+        "lastModified": 1796582133,
+        "narHash": "sha256-vishkrXclY3ShD5gZNfUThYgA4TPR0wWU914efBpb1s=",
         "owner": "bhr-tools",
         "repo": "Mail",
-        "rev": "a9928ec2a4fe57060202129dae054b43549c09b4",
+        "rev": "d85a57d73b250572a7506101a66d099e5d11c609",
         "type": "github"
       },
       "original": {
@@ -453,11 +453,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796581476,
-        "narHash": "sha256-pzR7MPdMeG4xB/KZW6R1gJx0/EOqCR1khENtTmVYmzw=",
+        "lastModified": 1796582136,
+        "narHash": "sha256-Au8SxlqTURBINPiL/ayf2Mu5UInUBbyDD4Kx25xevJM=",
         "owner": "bhr-tools",
         "repo": "Meals",
-        "rev": "1b44fd3700d56cd15cae2a36435b56d82c03342e",
+        "rev": "2e8c37cde1fdd38ce2a309fd8e0d84fe36c8031f",
         "type": "github"
       },
       "original": {
