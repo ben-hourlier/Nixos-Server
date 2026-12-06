@@ -9,11 +9,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796129760,
-        "narHash": "sha256-wYnASsHb7valk/KHogDxqky/MNAmoXgGmmx3gR40EwE=",
+        "lastModified": 1796581454,
+        "narHash": "sha256-4P7ftlY26E6XuIsgfsGqSnSNm0Z8rEeOTh32tmH+UUc=",
         "owner": "bhr-tools",
         "repo": "Calendar",
-        "rev": "e93b23e0075e28f290fa6485538f107c863a58ea",
+        "rev": "eab9766795bc7bab570c8457fbe017c97c6195bd",
         "type": "github"
       },
       "original": {
@@ -30,11 +30,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796373372,
-        "narHash": "sha256-DHTOkD8xx794fIqrgZfPNQ3JxXsPaJgp1jkIZosXk3A=",
+        "lastModified": 1796581458,
+        "narHash": "sha256-8xFNnsLE5QTcHF6ohFnS/FisYugLFd5wWvZFFeZB7SE=",
         "ref": "refs/heads/main",
-        "rev": "f9c142c8ad191f6f68aba2ea30e04c01e5f53dc3",
-        "revCount": 28,
+        "rev": "8f1464518976ca0887c9dec906d982c53697dfee",
+        "revCount": 30,
         "type": "git",
         "url": "ssh://git@github.com/bhr-tools/CV"
       },
@@ -198,11 +198,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796129757,
-        "narHash": "sha256-aa9RN3ZckZkCfApJpu1X4kWNWR9oD6XWjraszZ4wmlc=",
+        "lastModified": 1796581461,
+        "narHash": "sha256-W6UBIEFs6m+MoyOv9FkddLBye96Qsy8wOO4b32FvEeA=",
         "owner": "bhr-tools",
         "repo": "Focus",
-        "rev": "979c6c5d435d5729976f59c8f8dbbc1e80377cac",
+        "rev": "f05421e7e41fef45b867e1bead7c830bd095d2e8",
         "type": "github"
       },
       "original": {
@@ -220,11 +220,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796371380,
-        "narHash": "sha256-aQvyC4Mzoz14Z5zY+cdpMqOUhd7dyLMy2DWGtTFVpPA=",
+        "lastModified": 1796581464,
+        "narHash": "sha256-VQezq3RpuAYMl/RTuy8t2rOShLlrT3tuhjSjepLygtk=",
         "owner": "bhr-tools",
         "repo": "GetDone",
-        "rev": "ebf726b9caa9619086e32bda58dc376a828e8f41",
+        "rev": "a1bd1aa0d8e62de794b162a2fb8d6ec2107f0c4d",
         "type": "github"
       },
       "original": {
@@ -242,11 +242,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796373758,
-        "narHash": "sha256-ZrDDwe+5qPH6eEjYuxeOX7S4ZmJaJ92XD//c9hKm6UA=",
+        "lastModified": 1796581470,
+        "narHash": "sha256-p9vaUn1w9pgXBMId4IwsyRgPz7OXqBg5xzQwCprT2qk=",
         "owner": "bhr-tools",
         "repo": "Inventory",
-        "rev": "0bae969fe48f2cd7f59380cb33e40f9f65a7ace6",
+        "rev": "711cc60fb4401c1ac74b2b407ad62d65b9e2f456",
         "type": "github"
       },
       "original": {
@@ -431,11 +431,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796372800,
-        "narHash": "sha256-Bb2F6bQac7NBEcfNPGTk6d9rsiGV2COQHWqTrQNY7Cw=",
+        "lastModified": 1796581473,
+        "narHash": "sha256-wUA4l/Pa9ds8OXJumeg5otqmdy4FzBl8DOyhsU3T4ek=",
         "owner": "bhr-tools",
         "repo": "Mail",
-        "rev": "7737340c8ca3f84edd3e08a2102ea9c5f9a3a577",
+        "rev": "a9928ec2a4fe57060202129dae054b43549c09b4",
         "type": "github"
       },
       "original": {
@@ -453,11 +453,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796406832,
-        "narHash": "sha256-MqsqlYkc1WckDQASc05IWmx98FCGVmHybJZUlYubfrE=",
+        "lastModified": 1796581476,
+        "narHash": "sha256-pzR7MPdMeG4xB/KZW6R1gJx0/EOqCR1khENtTmVYmzw=",
         "owner": "bhr-tools",
         "repo": "Meals",
-        "rev": "4b8c9ffba45ea3411063397db0dfd49adf18df1b",
+        "rev": "1b44fd3700d56cd15cae2a36435b56d82c03342e",
         "type": "github"
       },
       "original": {
@@ -491,11 +491,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796406836,
-        "narHash": "sha256-43EC+rn0OCUZF+2hSk1ZvL4EB4Tz9bFgT2uLTAYgyMQ=",
+        "lastModified": 1796581480,
+        "narHash": "sha256-Khxh/QMr1ZBbQnKLyRqhGRNona06648gikrQpPt8hpw=",
         "ref": "refs/heads/main",
-        "rev": "61c606271252b0bcc7eed403c6f52fc8f7062ea2",
-        "revCount": 96,
+        "rev": "4a1ba810c38698c421e425f07a4eaf296f6b342c",
+        "revCount": 99,
         "type": "git",
         "url": "ssh://git@github.com/bhr-tools/Project"
       },
@@ -674,11 +674,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796079637,
-        "narHash": "sha256-06+5Zv/IjmqSkF0hMdg6tjo6pmaVTm/oXL759XRN+TI=",
+        "lastModified": 1796373374,
+        "narHash": "sha256-fYLhoRMyP13teO4Iybpj+IkNUadH/R0Gfp7cf+I7E+A=",
         "ref": "refs/heads/main",
-        "rev": "92745fb9d395605b996696c903ac3de39cb21f73",
-        "revCount": 44,
+        "rev": "1935d11a3b4081e7fbcea4a04da619ab2b190feb",
+        "revCount": 45,
         "type": "git",
         "url": "ssh://git@github.com/ben-hourlier/wip"
       },
