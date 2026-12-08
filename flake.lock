@@ -30,11 +30,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796581458,
-        "narHash": "sha256-8xFNnsLE5QTcHF6ohFnS/FisYugLFd5wWvZFFeZB7SE=",
+        "lastModified": 1796710663,
+        "narHash": "sha256-PgTc15SJsMKUayvR+0NdcqIbXqcqrlRQaDzV755Btsw=",
         "ref": "refs/heads/main",
-        "rev": "8f1464518976ca0887c9dec906d982c53697dfee",
-        "revCount": 30,
+        "rev": "5d27027e694b5395c0a4f5968f7fe72a8c58334a",
+        "revCount": 31,
         "type": "git",
         "url": "ssh://git@github.com/bhr-tools/CV"
       },
