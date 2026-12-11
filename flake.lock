@@ -491,11 +491,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796998244,
-        "narHash": "sha256-v892cqu8FNe9msw26wOkgX4Y7ZFjZ2V6yxpR23IoMZ8=",
+        "lastModified": 1796998982,
+        "narHash": "sha256-hrPH2/8bi1/7BJmbntxXgTvLlGDVBS9l4ahJiJAbUZo=",
         "ref": "refs/heads/main",
-        "rev": "5f4bdf5116b2cbcc2ed90f9a98a290ff83fbd9e8",
-        "revCount": 3,
+        "rev": "33c209b570b9ed06e8c74d42310bc5fa32d9a538",
+        "revCount": 5,
         "type": "git",
         "url": "ssh://git@github.com/bhr-tools/Project"
       },
