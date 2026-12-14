@@ -12,6 +12,7 @@
     ./secrets/sops.nix
 
     ./services/backup.nix
+    ./services/claude-windows.nix
     ./services/dashboard.nix
     ./services/health.nix
     ./services/infrastructure.nix
