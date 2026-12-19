@@ -93,6 +93,8 @@
       tutoring = { title = "Tutoring"; icon = "https://tutoring.bhr-sys.com/icons/icon.svg"; port = config.services.tutoring.instances.default.port; };
       # Caddy virtual host declared by the wip module itself.
       wip = { title = "Wip"; icon = "https://wip.bhr-sys.com/favicon.svg"; ping = "https://wip.bhr-sys.com"; };
+      # Caddy virtual host declared in utilities.nix (static ePortfolio).
+      ppp = { title = "ePortfolio"; icon = "mdi-briefcase"; ping = "https://ppp.bhr-sys.com"; };
 
       # --- Infrastructure ---
 

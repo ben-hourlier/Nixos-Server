@@ -8,6 +8,7 @@ let
     "git@github.com:ben-hourlier/N7Dev.git"
     "git@github.com:ben-hourlier/Nixos-Workstations.git"
     "git@github.com:ben-hourlier/Nixos-Server.git"
+    "git@github.com:ben-hourlier/ppp.git"
     "git@github.com:ben-hourlier/wip.git"
 
     "git@github.com:bhr-tools/Calendar"

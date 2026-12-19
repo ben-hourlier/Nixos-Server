@@ -105,6 +105,42 @@
     { name = "wip.bhr-sys.com"; type = "A"; value = config.homelab.tailnetIP; }
   ];
 
+  # ePortfolio (CAM, N7): static files, no build. A timer fetches main every 5 min and Caddy
+  # serves site/ from the checkout (publishing = git push). Root uses its SSH access to GitHub.
+  systemd.services.ppp-fetch = {
+    description = "Fetch the ePortfolio from GitHub";
+    after = [ "network-online.target" ];
+    wants = [ "network-online.target" ];
+    wantedBy = [ "multi-user.target" ];
+    path = [ pkgs.git pkgs.openssh ];
+    serviceConfig = { Type = "oneshot"; StateDirectory = "ppp"; StateDirectoryMode = "0755"; UMask = "0022"; };
+    script = ''
+      set -eu
+      repo=/var/lib/ppp/repo
+      if [ ! -d "$repo/.git" ]; then
+        git clone --quiet --branch main git@github.com:ben-hourlier/ppp.git "$repo"
+      else
+        git -C "$repo" fetch --quiet origin main
+        git -C "$repo" reset --quiet --hard FETCH_HEAD
+      fi
+    '';
+  };
+  systemd.timers.ppp-fetch = {
+    wantedBy = [ "timers.target" ];
+    timerConfig = { OnBootSec = "1min"; OnUnitActiveSec = "5min"; };
+  };
+  services.caddy.virtualHosts."ppp.bhr-sys.com".extraConfig = ''
+    root * /var/lib/ppp/repo/site
+    encode zstd gzip
+    header {
+      Content-Security-Policy "default-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; object-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
+      Referrer-Policy "no-referrer"
+      X-Content-Type-Options "nosniff"
+      -Server
+    }
+    file_server
+  '';
+
   services.webmail = {
     instances.ben = {
       accountsFile = config.sops.templates."webmail-accounts.json".path;
