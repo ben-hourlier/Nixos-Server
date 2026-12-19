@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:
+{ config, lib, pkgs, ... }:
 
 let
   githubRepos = [
@@ -24,6 +24,19 @@ let
     "git@github.com:bhr-tools/Workspace-Manager"
   ];
 
+  # Every instance of my apps, read from homelab.apps (services/sites.nix):
+  # an instance declared there is backed up without touching this file.
+  appInstances = lib.concatMap
+    (app: lib.mapAttrsToList (name: _: config.services.${app.service}.instances.${name}) app.instances)
+    (lib.attrValues config.homelab.apps);
+  # CV is not a homelab app (a single instance, its own module).
+  appDatabases = map (i: i.dbPath) appInstances ++ [ "${config.services.cv.dataDir}/cv.db" ];
+  # Files attached in Inventory and GetDone (invoices, manuals, tickets, photos) and
+  # the PDFs sent with each application (CV); only the directories that exist are taken.
+  appFiles = map (i: "${i.dataDir}/attachments") appInstances ++ [ "${config.services.cv.dataDir}/sent" ];
+
+  headscaleDb = config.services.headscale.settings.database.sqlite.path;
+
   dumpDir = "/mnt/disk1/backups/dumps";
   canaryDir = "/var/lib/backup-canary";
 
@@ -35,7 +48,8 @@ let
       set -euo pipefail
       mkdir -p "${dumpDir}/actual-budget"
 
-      # Vaultwarden & Paperless
+      # Vaultwarden & Paperless (their directories are in the snapshot too:
+      # attachments, sends and keys for Vaultwarden, documents for Paperless)
       if [ -f /var/lib/vaultwarden/db.sqlite3 ]; then
         sqlite3 /var/lib/vaultwarden/db.sqlite3 ".backup '${dumpDir}/vaultwarden.db'"
       fi
@@ -43,6 +57,10 @@ let
       if [ -f /var/lib/paperless/db.sqlite3 ]; then
         sqlite3 /var/lib/paperless/db.sqlite3 ".backup '${dumpDir}/paperless.db'"
       fi
+
+      # Headscale: the tailnet (nodes, users, pre-auth keys). Its keys are in the
+      # snapshot of its directory; without noise_private.key every device must log in again.
+      sqlite3 ${headscaleDb} ".backup '${dumpDir}/headscale.db'"
 
       # Immich (PostgreSQL)
       runuser -u postgres pg_dump immich > "${dumpDir}/immich_db.sql"
@@ -58,10 +76,12 @@ let
         done
       fi
 
-      # Self-hosted apps (GetDone, Focus, Calendar, Inventory, Meals, Project, CV):
-      # one SQLite database per instance directory, so new instances are picked up as is.
-      for db in /var/lib/getdone-*/*.db /var/lib/focus-*/*.db /var/lib/calendar-*/*.db /var/lib/inventory-*/*.db /var/lib/meals-*/*.db /var/lib/project-*/*.db /var/lib/cv/*.db; do
-        [ -f "$db" ] || continue
+      # My apps: one SQLite database per instance (appDatabases).
+      for db in ${lib.escapeShellArgs appDatabases}; do
+        if [ ! -f "$db" ]; then
+          echo "missing database: $db" >&2
+          continue
+        fi
         app_dir="$(basename "$(dirname "$db")")"
         mkdir -p "${dumpDir}/apps/$app_dir"
         sqlite3 "$db" ".backup '${dumpDir}/apps/$app_dir/$(basename "$db")'"
@@ -195,10 +215,9 @@ in
 
       kopia repository connect filesystem --path /mnt/disk1/backups/kopia
 
-      # Files attached in Inventory (invoices, manuals) and GetDone (tickets,
-      # photos), and the PDFs sent with each application (CV); their databases are in the dumps.
+      # Files of my apps (appFiles); their databases are in the dumps.
       attachments=()
-      for dir in /var/lib/inventory-*/attachments /var/lib/getdone-*/attachments /var/lib/cv/sent; do
+      for dir in ${lib.escapeShellArgs appFiles}; do
         if [ -d "$dir" ]; then attachments+=("$dir"); fi
       done
 
@@ -216,6 +235,8 @@ in
         /var/lib/actual \
         /var/lib/immich \
         /var/lib/paperless \
+        /var/lib/vaultwarden \
+        "${builtins.dirOf headscaleDb}" \
         /var/lib/syncthing/Sync/01-PROJECTS \
         /var/lib/syncthing/Sync/02-AREAS \
         /var/lib/syncthing/Sync/03-RESSOURCES \
