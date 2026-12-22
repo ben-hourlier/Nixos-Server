@@ -198,11 +198,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796582885,
-        "narHash": "sha256-y8Ae6acQXQC5y+BswLwDm4flnw+vlDPG4bEmFVUObws=",
+        "lastModified": 1797895390,
+        "narHash": "sha256-mXNlTWkVNHkBYS69SVzX9ATo1WBp5Nc5XF7wTZ2Iplo=",
         "owner": "bhr-tools",
         "repo": "Focus",
-        "rev": "bc3e58cf160a7eee3da401539a8bef92e75c8dd8",
+        "rev": "04a6b45ed1e0ec64c79164cbd7c85b606061b1a9",
         "type": "github"
       },
       "original": {
@@ -431,11 +431,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797230981,
-        "narHash": "sha256-YxFFJObBV46I7JBs0809mGKdiEOP/yG2uznTjUljgG0=",
+        "lastModified": 1797751437,
+        "narHash": "sha256-z/+Zxicjoa9QR9HutgAjlphpbLY06lH1+wXf/MzQdz0=",
         "owner": "bhr-tools",
         "repo": "Mail",
-        "rev": "22dc5571cae4dc887524d82d27c21b3831a065c2",
+        "rev": "9f4a1c82b4fe0b6317fcbbdc0701d34378f6e842",
         "type": "github"
       },
       "original": {
